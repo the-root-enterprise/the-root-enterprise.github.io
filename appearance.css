@@ -8,6 +8,14 @@
 .member-portrait { max-inline-size: 27rem; }
 .member-portrait > img { width: 100%; height: auto; }
 
+.asset-window > .hero-caption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: .4rem .8rem;
+  text-align: center;
+}
+
 .root-note h2 {
   margin-bottom: .75rem;
   font-size: clamp(2.2rem, 4.1vw, 4.1rem);
