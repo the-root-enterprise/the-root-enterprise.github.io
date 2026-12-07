@@ -74,7 +74,7 @@
       return;
     }
 
-    const updated = zanmenText(original);
+    const updated = node.parentElement.id === "books" ? "shoes" : zanmenText(original);
     if (updated === original) return;
     node.data = updated;
     restoreCopy.push(() => { node.data = original; });
