@@ -23,20 +23,20 @@
 
 :root {
   color-scheme: light;
-  --shell: #17171c;
-  --rail: #202027;
-  --chrome: #2b2a33;
-  --chrome-rule: #3c3945;
+  --shell: #211d23;
+  --rail: #29242d;
+  --chrome: #362d39;
+  --chrome-rule: #5a4858;
   --chrome-ink: #ece9f0;
   --chrome-muted: #bbb6c6;
-  --lavender: #d9c8fa;
-  --paper: #fbf7ec;
-  --paper-deep: #f0eade;
-  --paper-rule: #d9d0c0;
+  --lavender: #d9bfef;
+  --paper: #f8efe2;
+  --paper-deep: #eee2da;
+  --paper-rule: #d5c5bb;
   --ink: #242027;
   --muted: #625c59;
-  --red: #820000;
-  --blue: #254f83;
+  --red: #773729;
+  --blue: #494669;
   --serif: "Instrument Serif", Georgia, serif;
   --sans: "DM Sans", system-ui, sans-serif;
   --mono: "Mono for YHWH", ui-monospace, monospace;
@@ -280,8 +280,6 @@ h2 em { color: var(--red); }
 .books-section { padding-block: var(--section-space); }
 .root-section { border-block: 1px solid var(--paper-rule); background: var(--paper-deep); }
 .root-grid { padding-block: clamp(2.25rem, 4.25vw, 3.75rem); }
-.root-note { max-width: 64ch; color: var(--muted); padding-left: 1.2rem; border-left: 3px double #bda49b; }
-.root-note .line-link { margin-top: .65rem; }
 
 .directory .wrap, .story .wrap {
   width: min(calc(100% - 2 * var(--inset)), 84rem);

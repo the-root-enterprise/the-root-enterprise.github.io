@@ -1,0 +1,126 @@
+@import url("dev.css?v=han");
+
+:root {
+  --shell: #130820;
+  --rail: #20102d;
+  --chrome: #321643;
+  --chrome-rule: #785587;
+  --chrome-ink: #fff3eb;
+  --chrome-muted: #dec5e4;
+  --lavender: #ff8ec7;
+  --selected: #4b1d56;
+  --paper: #251232;
+  --paper-deep: #32143e;
+  --paper-rule: #76508a;
+  --ink: #fff3eb;
+  --muted: #e6c8eb;
+  --gold: #ffe183;
+  --green: #b9fa95;
+  --serif: "Instrument Serif", "Root Han", Georgia, serif;
+  --sans: "DM Sans", "Root Han", system-ui, sans-serif;
+  --mono: "Mono for YHWH", "Root Han", ui-monospace, monospace;
+}
+
+body {
+  background:
+    repeating-linear-gradient(124deg, #ff8ec714 0 1px, transparent 1px 14px),
+    radial-gradient(ellipse at 10% 0, #4e1c60, transparent 54rem),
+    var(--shell);
+}
+
+.masthead {
+  background-color: var(--shell);
+  box-shadow: inset 0 3px var(--lavender), inset 0 4px var(--gold);
+}
+
+.wordmark-icon {
+  border-color: var(--lavender);
+  box-shadow: 2px 2px var(--gold);
+}
+
+html[data-appearance="yue"] .appearance-toggle {
+  border-color: var(--lavender);
+  box-shadow: 2px 2px var(--green);
+  color: var(--gold);
+}
+
+.workspace {
+  box-shadow: 0 0 2.75rem #b6296d38, .35rem .35rem 0 #49265e;
+}
+
+.workspace-nav [aria-current="page"] {
+  box-shadow: inset 3px 0 var(--green);
+}
+
+.file-bar {
+  background:
+    repeating-linear-gradient(90deg, #ffe18317 0 1px, transparent 1px 1rem),
+    var(--chrome);
+}
+
+.file-tab { box-shadow: inset 0 2px var(--green), inset 0 3px var(--lavender); }
+
+.hero, .member-hero {
+  background:
+    repeating-linear-gradient(0deg, #ff8ec709 0 1px, transparent 1px 7px),
+    radial-gradient(ellipse at 16% 82%, #67235a85, transparent 67%);
+}
+
+.hero h1 em, .member-hero h1 {
+  color: var(--gold);
+  text-shadow: .06em .06em #7e307d, -.025em -.025em #ff8ec754;
+}
+
+.hero::before {
+  filter: grayscale(1) invert(1) contrast(1.55) sepia(1) saturate(2) hue-rotate(265deg);
+  opacity: .38;
+}
+
+.hero::after { opacity: .33; }
+
+.hero .asset-window, .member-portrait {
+  border-color: var(--lavender);
+  box-shadow: .35rem .35rem 0 #a63a7b, .7rem .7rem 0 #5d3575, 0 0 1.6rem #ff8ec72b;
+}
+
+.hero .asset-bar, .member-portrait .asset-bar {
+  background: linear-gradient(112deg, var(--selected), var(--rail) 86%);
+  color: var(--gold);
+}
+
+.hero-image { filter: saturate(1.4) contrast(1.1); }
+
+.group h3 {
+  border-top-color: var(--lavender);
+  box-shadow: inset 0 -.25rem #ff8ec718;
+}
+
+.directory-grid > .group:last-child h3 {
+  border-top-color: var(--green);
+  box-shadow: inset 0 -.25rem #b9fa951a;
+}
+
+.story, .root-section {
+  background:
+    radial-gradient(ellipse at 85% 100%, #8d3a5a4a, transparent 68%),
+    var(--paper-deep);
+}
+
+.root-section::before { opacity: .29; }
+
+html[data-appearance="yue"] .root-note { --welcome-accent: var(--green); }
+
+.book-card { border-inline-start: .25rem solid var(--lavender); }
+.book-card:nth-child(even) { border-inline-start-color: var(--green); }
+
+.member-statement {
+  background:
+    repeating-linear-gradient(124deg, #ff8ec714 0 1px, transparent 1px 14px),
+    var(--rail);
+}
+
+.member-statement blockquote { color: var(--gold); }
+
+@media (min-width: 62rem) {
+  .hero .asset-window { transform: rotate(1.35deg); }
+}

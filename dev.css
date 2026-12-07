@@ -363,8 +363,6 @@ h2 em { color: var(--gold); }
   pointer-events: none;
 }
 .root-grid { padding-block: clamp(2.25rem, 4.25vw, 3.75rem); }
-.root-note { max-width: 64ch; color: var(--muted); padding-left: 1.2rem; border-left: 3px double var(--paper-rule); }
-.root-note .line-link { margin-top: .65rem; }
 
 .directory .wrap, .story .wrap {
   width: min(calc(100% - 2 * var(--inset)), 84rem);

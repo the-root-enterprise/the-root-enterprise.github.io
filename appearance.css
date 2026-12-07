@@ -5,6 +5,13 @@
   unicode-range: U+10900-1091F;
 }
 
+@font-face {
+  font-family: "Root Han";
+  src: url("assets/fonts/root-han.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+4E00-9FFF;
+}
+
 .member-portrait { max-inline-size: 27rem; }
 .member-portrait > img { width: 100%; height: auto; }
 
@@ -16,15 +23,38 @@
   text-align: center;
 }
 
+.root-note {
+  --welcome-accent: var(--lavender);
+  padding: clamp(1.35rem, 4vw, 3.5rem);
+  border: 1px solid var(--paper-rule);
+  border-inline-start: .4rem solid var(--welcome-accent);
+  border-radius: .35rem;
+  background:
+    radial-gradient(ellipse at 100% 0, color-mix(in srgb, var(--welcome-accent) 25%, transparent), transparent 68%),
+    var(--paper);
+  color: var(--ink);
+  box-shadow: 0 .5rem 1.65rem #1a102322;
+}
+
 .root-note h2 {
-  margin-bottom: .75rem;
-  font-size: clamp(2.2rem, 4.1vw, 4.1rem);
+  max-inline-size: 23ch;
+  margin-bottom: 1rem;
+  font-size: clamp(2.3rem, 5.3vw, 5rem);
+  line-height: 1.02;
   text-wrap: balance;
 }
 
 .welcome-intro {
-  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  max-inline-size: 52ch;
+  color: var(--muted);
+  font-size: clamp(1.3rem, 2.2vw, 1.75rem);
   line-height: 1.5;
+}
+
+.root-note .welcome-link {
+  min-block-size: 2.75rem;
+  margin-top: 1.5rem;
+  align-items: center;
 }
 
 .directory-grid {
@@ -98,9 +128,5 @@
 }
 
 .appearance-icon {
-  inline-size: .95rem;
-  block-size: .95rem;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  background: linear-gradient(90deg, currentColor 50%, transparent 50%);
+  font: 1.25rem / 1 "Root Han", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
 }

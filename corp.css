@@ -371,9 +371,6 @@ h2 {
 }
 
 .root-grid { padding-block: clamp(2.6rem, 5vw, 4.75rem); }
-.root-note { max-width: 66ch; }
-.root-note p { color: var(--muted); }
-.root-note .line-link { display: inline-block; margin-top: .75rem; }
 
 .books-section {
   padding-block: var(--section-space);
