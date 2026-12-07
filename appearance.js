@@ -1,9 +1,9 @@
 (() => {
   const appearances = [
-    { name: "corp", glyph: "日", label: "Corp", stylesheet: "corp.css", color: "#181714" },
-    { name: "workspace", glyph: "明", label: "Workspace", stylesheet: "style.css", color: "#211d23" },
-    { name: "dev", glyph: "月", label: "Dev", stylesheet: "dev.css", color: "#131317" },
-    { name: "yue", glyph: "曰", label: "Yue", stylesheet: "yue.css", color: "#2b2520" },
+    { name: "corp", glyph: "日", stylesheet: "corp.css", color: "#181714" },
+    { name: "workspace", glyph: "明", stylesheet: "style.css", color: "#211d23" },
+    { name: "dev", glyph: "月", stylesheet: "dev.css", color: "#131317" },
+    { name: "yue", glyph: "曰", stylesheet: "yue.css", color: "#2b2520" },
   ];
   const rebuses = new Map([
     ["we the nameless", "山三"], ["ceo & founder", "CEO & Fo一d二"],
@@ -111,7 +111,7 @@
       applyAppearance(selected);
       setZanmen(selected.name === "yue");
       icon.textContent = selected.glyph;
-      const label = `Switch appearance from ${selected.label} to ${nextAppearance().label}`;
+      const label = `switch to ${nextAppearance().glyph}`;
       toggle.setAttribute("aria-label", label);
       toggle.title = label;
     }
