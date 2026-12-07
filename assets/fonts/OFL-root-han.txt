@@ -2,7 +2,7 @@
 
 Root Han is a renamed WOFF2 subset of Noto Serif CJK TC Regular.
 Source: https://github.com/notofonts/noto-cjk/tree/main/Serif/OTF/TraditionalChinese
-Changes: subset to the 21 Han characters used by the website, rename the font, and encode as WOFF2.
+Changes: subset to the Han characters used by the website, rename the font, and encode as WOFF2.
 
 This Font Software is licensed under the SIL Open Font License,
 Version 1.1.

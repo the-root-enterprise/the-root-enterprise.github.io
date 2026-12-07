@@ -15,6 +15,9 @@
 .member-portrait { max-inline-size: 27rem; }
 .member-portrait > img { width: 100%; height: auto; }
 
+.hero-intro { max-inline-size: 34ch; text-wrap: pretty; }
+.yue-archive { display: none; }
+
 .asset-window > .hero-caption {
   display: flex;
   align-items: center;
@@ -57,11 +60,21 @@
   align-items: center;
 }
 
+.directory-tagline {
+  max-inline-size: 42ch;
+  margin-block-start: .9rem;
+  padding-inline-start: .85rem;
+  border-inline-start: 2px solid var(--lavender);
+  color: var(--muted);
+  font: italic clamp(1.3rem, 2.25vw, 1.75rem) / 1.3 var(--serif);
+  text-wrap: pretty;
+}
+
 .directory-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 2.5rem clamp(2rem, 5vw, 5rem);
-  margin-top: clamp(2rem, 4vw, 3.5rem);
+  margin-top: clamp(1.6rem, 3.2vw, 2.85rem);
 }
 
 @media (max-width: 43rem) {
@@ -94,6 +107,8 @@
     }
   }
 }
+
+.book-cover { outline: 1px solid var(--chrome-rule); outline-offset: -1px; }
 
 .masthead-actions {
   display: flex;
@@ -128,5 +143,5 @@
 }
 
 .appearance-icon {
-  font: 1.25rem / 1 "Root Han", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  font: 1.35rem / 1 "Root Han", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
 }

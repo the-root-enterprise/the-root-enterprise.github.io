@@ -255,10 +255,8 @@ h2 em { color: var(--gold); }
   overflow: clip;
   background: radial-gradient(ellipse at 24% 97%, #a6764a24, transparent 62%);
 }
-.hero::before, .hero::after {
+.hero-copy::after, .hero::after {
   content: "";
-  position: absolute;
-  z-index: -1;
   pointer-events: none;
   background-image: url("assets/wadi-el-hol.jpg");
   background-repeat: no-repeat;
@@ -268,15 +266,18 @@ h2 em { color: var(--gold); }
   mask-composite: intersect;
   mix-blend-mode: screen;
 }
-.hero::before {
-  inset: auto auto .55rem 1rem;
-  width: min(46%, 31rem);
+.hero-copy::after {
+  display: block;
+  width: min(88%, 25rem);
+  margin-block-start: clamp(1rem, 1.8vw, 1.5rem);
   aspect-ratio: 730 / 257;
   background-size: 147.95% 375.88%;
   background-position: 12.86% 26.09%;
-  opacity: .24;
+  opacity: .28;
 }
 .hero::after {
+  position: absolute;
+  z-index: -1;
   inset: auto .6rem .45rem auto;
   width: min(24%, 11rem);
   aspect-ratio: 517 / 632;
@@ -605,6 +606,7 @@ h2 em { color: var(--gold); }
     grid-template-columns: minmax(0, 1fr);
   }
   .hero, .member-hero { gap: 1.75rem; }
+  .hero-copy::after { width: min(72%, 22rem); }
   .hero h1 { font-size: clamp(2.6rem, 9.5cqw, 4.65rem); }
   .hero-image { aspect-ratio: 3 / 2; }
   .member-portrait { width: min(100%, 30rem); }
@@ -614,10 +616,8 @@ h2 em { color: var(--gold); }
   :root { --inset: 1.05rem; }
   .wrap { width: calc(100% - 1.25rem); }
   .masthead-inner { min-height: 4rem; gap: .5rem; }
-  .wordmark { gap: .45rem; font-size: .85rem; }
-  .masthead .wordmark::after { margin-inline-start: .15rem; font-size: 1.12rem; }
-  .hero { padding-bottom: 4.65rem; }
-  .hero::before { width: min(71%, 22rem); }
+  .wordmark { gap: .4rem; font-size: .85rem; }
+  .masthead .wordmark::after { margin-inline-start: 0; font-size: .86rem; letter-spacing: .04em; }
   .wordmark-icon { width: 1.9rem; height: 1.9rem; --ld-size: 1.12rem; }
   .masthead-github { flex: none; gap: .35rem; padding: .42rem; font-size: .68rem; white-space: nowrap; }
   .workspace-nav { padding: .45rem; }

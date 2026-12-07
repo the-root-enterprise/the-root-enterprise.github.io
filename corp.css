@@ -226,13 +226,21 @@ h1, h2, h3, h4, p, figure { margin: 0; }
 
 .button:hover { background: #ffdec5; }
 
+.hero .asset-window {
+  overflow: clip;
+  border: 1px solid var(--chrome-rule);
+  border-radius: .3rem;
+  background: var(--chrome);
+}
+
+.hero .hero-caption { border-bottom: 1px solid var(--chrome-rule); }
+
 .hero-image {
   width: 100%;
   height: auto;
   aspect-ratio: 1.2;
   object-fit: cover;
   object-position: 52% center;
-  border: 1px solid #795840;
 }
 
 .directory {
