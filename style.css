@@ -525,6 +525,12 @@ h2 em { color: var(--red); }
   background: #292732;
   color: var(--chrome-ink);
 }
+.statement-intro {
+  font-size: clamp(1.25rem, 2.1vw, 1.65rem);
+  font-weight: 600;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
 .member-statement blockquote {
   margin: 1.35rem 0 1rem;
   padding-left: clamp(.85rem, 2vw, 1.5rem);
