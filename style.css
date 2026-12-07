@@ -325,6 +325,11 @@ h2 {
 
 .signoff p + p { margin-top: .55em; }
 
+.signoff-logo {
+  margin-top: 1rem;
+  border-radius: .25rem;
+}
+
 .footer-inner { padding-block: 1rem; }
 .footer-inner > a:last-child { color: #e9d9c7; }
 
