@@ -246,6 +246,11 @@ h2 {
   border-bottom: 1px solid var(--rule);
 }
 
+.organization-standalone {
+  margin-top: 2.5rem;
+  border-top: 1px solid var(--rule);
+}
+
 .organization > img {
   object-fit: cover;
   background: #211b16;
@@ -254,7 +259,7 @@ h2 {
   margin-top: .11rem;
 }
 
-.organization h4 {
+.organization h3, .organization h4 {
   font: 400 clamp(1.9rem, 3vw, 2.55rem)/.96 var(--serif);
   letter-spacing: -.018em;
 }
