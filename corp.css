@@ -245,13 +245,6 @@ h2 {
   letter-spacing: -.028em;
 }
 
-.directory-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2.5rem clamp(2rem, 5vw, 5rem);
-  margin-top: clamp(2rem, 4vw, 3.5rem);
-}
-
 .group h3 {
   padding: .85rem 0;
   border-top: 2px solid var(--ink);
@@ -512,7 +505,7 @@ h2 {
   .hero-image { aspect-ratio: 1.55; }
   .member-portrait { width: min(100%, 31rem); }
 
-  .directory-grid, .story-grid, .book-grid, .bio-section, .statement-inner {
+  .story-grid, .book-grid, .bio-section, .statement-inner {
     grid-template-columns: minmax(0, 1fr);
   }
 

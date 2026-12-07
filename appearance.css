@@ -8,6 +8,44 @@
 .member-portrait { max-inline-size: 27rem; }
 .member-portrait > img { width: 100%; height: auto; }
 
+.directory-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem clamp(2rem, 5vw, 5rem);
+  margin-top: clamp(2rem, 4vw, 3.5rem);
+}
+
+@media (max-width: 43rem) {
+  .directory-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@supports (grid-template-rows: subgrid) {
+  @media (width > 43rem) {
+    .directory-grid { row-gap: 0; }
+
+    /* Share the heading row and three organization rows across both columns. */
+    .directory-grid > .group,
+    .directory-grid .organizations {
+      display: grid;
+      grid-template-rows: subgrid;
+    }
+
+    .directory-grid > .group { grid-row: span 4; }
+    .directory-grid .organizations { grid-row: span 3; }
+
+    .directory-grid .organization-copy {
+      display: flex;
+      flex-direction: column;
+      align-self: stretch;
+    }
+
+    .directory-grid .organization-links {
+      margin-top: auto;
+      padding-top: .52rem;
+    }
+  }
+}
+
 .masthead-actions {
   display: flex;
   align-items: center;
