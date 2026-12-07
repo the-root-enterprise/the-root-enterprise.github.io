@@ -8,6 +8,17 @@
 .member-portrait { max-inline-size: 27rem; }
 .member-portrait > img { width: 100%; height: auto; }
 
+.root-note h2 {
+  margin-bottom: .75rem;
+  font-size: clamp(2.2rem, 4.1vw, 4.1rem);
+  text-wrap: balance;
+}
+
+.welcome-intro {
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  line-height: 1.5;
+}
+
 .directory-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
