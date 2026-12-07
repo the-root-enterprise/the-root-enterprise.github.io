@@ -247,8 +247,12 @@ h2 {
 }
 
 .organization-standalone {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  gap: .75rem;
   margin-top: 2.5rem;
   border-top: 1px solid var(--rule);
+  text-align: center;
 }
 
 .organization > img {
@@ -275,6 +279,8 @@ h2 {
   gap: .4rem 1rem;
   margin-top: .52rem;
 }
+
+.organization-standalone .organization-links { justify-content: center; }
 
 .organization-links a, .story-heading > a {
   color: var(--rust);
