@@ -7,9 +7,9 @@
   <meta name="theme-color" content="#17171c">
   <title>The Root Enterprise</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" id="appearance-style" href="style.css?v=appearance">
-  <link rel="stylesheet" href="appearance.css">
-  <script src="appearance.js"></script>
+  <link rel="stylesheet" id="appearance-style" href="style.css?v=button">
+  <link rel="stylesheet" href="appearance.css?v=button">
+  <script src="appearance.js?v=button"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,18 +25,12 @@
         <a href="#new-books">Books</a>
         <a href="yhwh.html">Meet YHWH</a>
       </nav>
-      <div class="appearance" hidden>
-        <label for="appearance-level">Appearance</label>
-        <div class="appearance-control">
-          <input type="range" id="appearance-level" min="0" max="2" step="1" value="1" aria-valuetext="Workspace">
-          <div class="appearance-stops" aria-hidden="true">
-            <span data-level="corp">Corp</span>
-            <span data-level="workspace">Workspace</span>
-            <span data-level="dev">Dev</span>
-          </div>
-        </div>
+      <div class="masthead-actions">
+        <button class="appearance-toggle" id="appearance-toggle" type="button" aria-label="Switch appearance" hidden>
+          <span class="appearance-icon" aria-hidden="true"></span>
+        </button>
+        <a class="masthead-github" href="https://github.com/the-root-enterprise">GitHub <span aria-hidden="true">↗</span></a>
       </div>
-      <a class="masthead-github" href="https://github.com/the-root-enterprise">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
@@ -206,11 +200,10 @@
           </div>
         </article>
 
-        <section class="root-section" id="root" aria-labelledby="root-title">
+        <section class="root-section" id="root" aria-label="YHWH">
           <div class="root-grid">
             <div class="root-note">
               <p class="stage-direction">The website dozes off for a few moments.</p>
-              <h2 id="root-title">Root welcomes YHWH</h2>
               <p>We are proud to welcome a highly experienced and very well regarded new member to the Root Enterprise. Yes, that’s right. The Old Testament God has joined the team. We look forward to working with him as he brings his name to the digital world.</p>
               <a class="line-link" href="yhwh.html">Read YHWH’s bio</a>
             </div>

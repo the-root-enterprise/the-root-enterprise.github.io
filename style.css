@@ -281,7 +281,6 @@ h2 em { color: var(--red); }
 .root-section { border-block: 1px solid var(--paper-rule); background: var(--paper-deep); }
 .root-grid { padding-block: clamp(2.25rem, 4.25vw, 3.75rem); }
 .root-note { max-width: 64ch; color: var(--muted); padding-left: 1.2rem; border-left: 3px double #bda49b; }
-.root-note h2 { margin-bottom: .5rem; color: var(--ink); font: clamp(2.1rem, 3.5vw, 3.2rem) / .98 var(--serif); }
 .root-note .line-link { margin-top: .65rem; }
 .stage-direction { margin-bottom: .35rem; color: var(--red); font-style: italic; }
 
@@ -449,19 +448,7 @@ h2 em { color: var(--red); }
 }
 .member-role { color: var(--red); font: italic clamp(2.1rem, 3.6vw, 3.25rem) / 1 var(--serif); }
 .member-intro { margin-top: 1rem; }
-.member-portrait blockquote {
-  display: grid;
-  place-content: center;
-  min-height: clamp(13rem, 23vw, 19rem);
-  margin: .65rem;
-  padding: clamp(1rem, 3vw, 2.1rem);
-  border: 3px double #aa7d72;
-  background: #ebe1d0;
-  color: var(--red);
-  text-align: center;
-  text-wrap: balance;
-}
-.member-portrait figcaption { padding: .05rem .75rem .75rem; color: var(--chrome-muted); font-size: .85rem; }
+.member-portrait figcaption { padding: .65rem .75rem .75rem; color: var(--chrome-muted); font-size: .85rem; }
 .member-portrait figcaption a { color: var(--lavender); }
 .bio-nav {
   display: flex;

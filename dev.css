@@ -364,7 +364,6 @@ h2 em { color: var(--gold); }
 }
 .root-grid { padding-block: clamp(2.25rem, 4.25vw, 3.75rem); }
 .root-note { max-width: 64ch; color: var(--muted); padding-left: 1.2rem; border-left: 3px double var(--paper-rule); }
-.root-note h2 { margin-bottom: .5rem; color: var(--ink); font: clamp(1.5rem, 2.6vw, 2.5rem) / 1.12 var(--mono); letter-spacing: -.055em; }
 .root-note .line-link { margin-top: .65rem; }
 .stage-direction { margin-bottom: .35rem; color: var(--gold); font-style: italic; }
 
@@ -531,20 +530,7 @@ h2 em { color: var(--gold); }
 }
 .member-role { color: var(--gold); font: italic clamp(2.1rem, 3.6vw, 3.25rem) / 1 var(--serif); }
 .member-intro { margin-top: 1rem; }
-.member-portrait blockquote {
-  display: grid;
-  place-content: center;
-  min-height: clamp(13rem, 23vw, 19rem);
-  margin: .65rem;
-  padding: clamp(1rem, 3vw, 2.1rem);
-  border: 3px double var(--paper-rule);
-  background: radial-gradient(ellipse at 50% 100%, #a6764a25, transparent 75%), var(--paper);
-  color: var(--gold);
-  text-align: center;
-  text-wrap: balance;
-}
-
-.member-portrait figcaption { padding: .05rem .75rem .75rem; color: var(--chrome-muted); font-size: .85rem; }
+.member-portrait figcaption { padding: .65rem .75rem .75rem; color: var(--chrome-muted); font-size: .85rem; }
 .member-portrait figcaption a { color: var(--lavender); }
 .bio-nav {
   display: flex;

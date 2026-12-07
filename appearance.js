@@ -1,7 +1,7 @@
 (() => {
   const appearances = [
     { name: "corp", label: "Corp", stylesheet: "corp.css", color: "#181714" },
-    { name: "workspace", label: "Workspace", stylesheet: "style.css?v=appearance", color: "#17171c" },
+    { name: "workspace", label: "Workspace", stylesheet: "style.css", color: "#17171c" },
     { name: "dev", label: "Dev", stylesheet: "dev.css", color: "#131317" },
   ];
   const preferenceKey = "root-enterprise-appearance";
@@ -13,12 +13,13 @@
     const saved = localStorage.getItem(preferenceKey);
     selected = appearances.find(({ name }) => name === saved) ?? selected;
   } catch {
-    // Storage can be unavailable even when the slider itself works.
+    // Storage can be unavailable even when appearance switching works.
   }
 
   function applyAppearance(appearance) {
-    if (stylesheet.getAttribute("href") !== appearance.stylesheet) {
-      stylesheet.href = appearance.stylesheet;
+    const href = `${appearance.stylesheet}?v=button`;
+    if (stylesheet.getAttribute("href") !== href) {
+      stylesheet.href = href;
     }
     document.documentElement.dataset.appearance = appearance.name;
     themeColor.content = appearance.color;
@@ -27,18 +28,28 @@
   applyAppearance(selected);
 
   document.addEventListener("DOMContentLoaded", () => {
-    const slider = document.getElementById("appearance-level");
-    slider.value = appearances.indexOf(selected);
-    slider.setAttribute("aria-valuetext", selected.label);
-    slider.closest(".appearance").hidden = false;
+    const toggle = document.getElementById("appearance-toggle");
 
-    slider.addEventListener("input", () => {
-      const appearance = appearances[slider.valueAsNumber];
-      applyAppearance(appearance);
-      slider.setAttribute("aria-valuetext", appearance.label);
+    function nextAppearance() {
+      return appearances[(appearances.indexOf(selected) + 1) % appearances.length];
+    }
+
+    function labelToggle() {
+      const label = `Switch appearance from ${selected.label} to ${nextAppearance().label}`;
+      toggle.setAttribute("aria-label", label);
+      toggle.title = label;
+    }
+
+    labelToggle();
+    toggle.hidden = false;
+
+    toggle.addEventListener("click", () => {
+      selected = nextAppearance();
+      applyAppearance(selected);
+      labelToggle();
 
       try {
-        localStorage.setItem(preferenceKey, appearance.name);
+        localStorage.setItem(preferenceKey, selected.name);
       } catch {
         // Keep the selected appearance for this page.
       }

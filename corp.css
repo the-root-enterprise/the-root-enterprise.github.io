@@ -39,11 +39,6 @@
   --serif: "Instrument Serif", Georgia, serif;
   --sans: "DM Sans", system-ui, sans-serif;
   --mono: ui-monospace, monospace;
-  --appearance-bg: var(--chrome);
-  --appearance-border: var(--chrome-rule);
-  --appearance-ink: var(--chalk);
-  --appearance-muted: var(--chrome-muted);
-  --appearance-accent: var(--clay);
   --gutter: clamp(1.25rem, 5vw, 5rem);
   --section-space: clamp(4rem, 7vw, 7rem);
 }
@@ -384,16 +379,8 @@ h2 {
 
 .root-grid { padding-block: clamp(2.6rem, 5vw, 4.75rem); }
 .root-note { max-width: 66ch; }
-.root-note h2 {
-  margin-bottom: .65rem;
-  font: 400 clamp(2.7rem, 5vw, 4.2rem)/.98 var(--serif);
-}
 .root-note p { color: var(--muted); }
-.root-note .stage-direction {
-  margin-bottom: .6rem;
-  color: var(--rust);
-  font-style: italic;
-}
+.root-note .stage-direction { display: none; }
 .root-note .line-link { display: inline-block; margin-top: .75rem; }
 
 .books-section {
@@ -436,19 +423,6 @@ h2 {
   padding: .8rem;
   border: 1px solid #795840;
   background: #241e1a;
-}
-
-.member-portrait blockquote {
-  display: grid;
-  place-content: center;
-  min-height: clamp(13rem, 24vw, 21rem);
-  margin: 0;
-  padding: clamp(1.25rem, 3.5vw, 2.5rem);
-  border: 1px solid var(--rule);
-  background: var(--story-paper);
-  color: var(--rust);
-  text-align: center;
-  text-wrap: balance;
 }
 
 .member-portrait figcaption {
@@ -544,6 +518,11 @@ h2 {
 
   .masthead-inner, .footer-inner { gap: .65rem 1rem; }
   .footer-inner { flex-wrap: wrap; }
+}
+
+@media (max-width: 29rem) {
+  .masthead .wordmark { flex: 1; min-width: 0; gap: .5rem; font-size: .9rem; }
+  .masthead-github { padding: .4rem .55rem; font-size: .8rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
