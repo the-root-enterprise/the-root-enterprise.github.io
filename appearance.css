@@ -1,0 +1,79 @@
+@font-face {
+  font-family: "YHWH Paleo Hebrew";
+  src: url("assets/fonts/babel-paleo-hebrew-phoenician.ttf") format("truetype");
+  font-display: swap;
+  unicode-range: U+10900-1091F;
+}
+
+.member-portrait .profile-inscription {
+  font: clamp(1.85rem, 4.2vw, 3.8rem) / 1.3 "YHWH Paleo Hebrew", serif;
+}
+
+.appearance {
+  display: grid;
+  grid-template-columns: auto minmax(8.75rem, 1fr);
+  align-items: center;
+  gap: .65rem;
+  inline-size: 16rem;
+  padding: .35rem .65rem;
+  border: 1px solid var(--appearance-border, var(--chrome-rule));
+  border-radius: .35rem;
+  background: var(--appearance-bg, var(--chrome));
+  color: var(--appearance-muted, var(--chrome-muted));
+  font: .73rem / 1.25 var(--mono);
+}
+
+.appearance[hidden] { display: none; }
+.appearance label { color: var(--appearance-ink, var(--chrome-ink)); }
+
+.appearance input {
+  display: block;
+  width: 100%;
+  min-height: 1.4rem;
+  margin: 0;
+  accent-color: var(--appearance-accent, var(--lavender));
+  cursor: pointer;
+}
+
+.appearance input:focus-visible {
+  outline: 2px solid var(--appearance-accent, var(--lavender));
+  outline-offset: 1px;
+  border-radius: .2rem;
+}
+
+.appearance-stops {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  text-align: center;
+}
+
+.appearance-stops > :first-child { text-align: left; }
+.appearance-stops > :last-child { text-align: right; }
+
+[data-appearance="corp"] [data-level="corp"],
+[data-appearance="workspace"] [data-level="workspace"],
+[data-appearance="dev"] [data-level="dev"] {
+  color: var(--appearance-ink, var(--chrome-ink));
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+
+:is([data-appearance="workspace"], [data-appearance="dev"]) .masthead-inner .appearance {
+  margin-inline-start: auto;
+}
+
+@media (max-width: 40rem) {
+  :is([data-appearance="workspace"], [data-appearance="dev"]) .masthead-inner {
+    flex-wrap: wrap;
+    gap: .55rem 1rem;
+    padding-block: .5rem;
+  }
+
+  .masthead-inner .appearance {
+    order: 1;
+    margin-inline: 0;
+    inline-size: 100%;
+  }
+
+  [data-appearance="corp"] .masthead-inner .corp-nav { order: 2; }
+}

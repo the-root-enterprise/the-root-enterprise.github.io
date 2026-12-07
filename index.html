@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-appearance="workspace">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,7 +7,9 @@
   <meta name="theme-color" content="#17171c">
   <title>The Root Enterprise</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" id="appearance-style" href="style.css?v=appearance">
+  <link rel="stylesheet" href="appearance.css">
+  <script src="appearance.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -17,6 +19,23 @@
         <span class="wordmark-icon"><span class="ld-mark" aria-hidden="true"></span></span>
         <span>The Root Enterprise</span>
       </a>
+      <nav class="corp-nav" aria-label="Main navigation">
+        <a href="#organizations">Organizations</a>
+        <a href="#our-story">Our story</a>
+        <a href="#new-books">Books</a>
+        <a href="yhwh.html">Meet YHWH</a>
+      </nav>
+      <div class="appearance" hidden>
+        <label for="appearance-level">Appearance</label>
+        <div class="appearance-control">
+          <input type="range" id="appearance-level" min="0" max="2" step="1" value="1" aria-valuetext="Workspace">
+          <div class="appearance-stops" aria-hidden="true">
+            <span data-level="corp">Corp</span>
+            <span data-level="workspace">Workspace</span>
+            <span data-level="dev">Dev</span>
+          </div>
+        </div>
+      </div>
       <a class="masthead-github" href="https://github.com/the-root-enterprise">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </header>
@@ -189,49 +208,35 @@
 
         <section class="root-section" id="root" aria-labelledby="root-title">
           <div class="root-grid">
-            <div class="dictionary">
-              <span class="ideograph" lang="zh">根</span>
-              <div>
-                <h2 id="root-title">A word about roots</h2>
-                <p>Gen. Root, radical, origin, source.<br>Also a measure word for long, slender things.<sup><a href="#chopsticks" aria-label="Read the note on long, slender things">1</a></sup></p>
-                <p class="note-small" id="chopsticks"><sup>1</sup> Fingers, rods, bones, chopsticks. You get the idea.</p>
-              </div>
-            </div>
             <div class="root-note">
               <p class="stage-direction">The website dozes off for a few moments.</p>
-              <h3>Root welcomes YHWH</h3>
+              <h2 id="root-title">Root welcomes YHWH</h2>
               <p>We are proud to welcome a highly experienced and very well regarded new member to the Root Enterprise. Yes, that’s right. The Old Testament God has joined the team. We look forward to working with him as he brings his name to the digital world.</p>
               <a class="line-link" href="yhwh.html">Read YHWH’s bio</a>
             </div>
           </div>
         </section>
 
-        <section class="books-section" id="new-books" aria-labelledby="books-title">
-          <div>
-            <div class="section-head">
-              <h2 id="books-title">Some are new.</h2>
-              <p>GitHub is where we keep the source. Amazon is where we keep the books that go in your hands.</p>
-            </div>
-            <div class="book-grid">
-              <article class="book-card" id="we-the-nameless">
-                <img class="book-cover" src="assets/genesis-cover.jpg" width="1024" height="1536" alt="" loading="lazy">
-                <div>
-                  <h3>We The Nameless</h3>
-                  <p>Our first book is Genesis. It starts at the beginning, as you might expect.</p>
-                  <a class="line-link" href="https://www.amazon.com/dp/B0HNQ23QKT">Genesis on Amazon</a>
-                  <a class="line-link secondary-book-link" href="https://wethenameless.com/">Visit the book site</a>
-                </div>
-              </article>
-              <article class="book-card" id="burn-math-class">
-                <!-- Cover from Basic Books: https://www.hachettebookgroup.com/titles/jason-wilkes/burn-math-class/9780465073818/ -->
-                <img class="book-cover" src="assets/burn-math-class.jpg" width="421" height="639" alt="" loading="lazy">
-                <div>
-                  <h3>Burn Math Class</h3>
-                  <p>Jason Wilkes invites you to rebuild mathematics yourself, starting with arithmetic.</p>
-                  <a class="line-link" href="https://www.amazon.com/dp/0465053734">Burn Math Class on Amazon</a>
-                </div>
-              </article>
-            </div>
+        <section class="books-section" id="new-books" aria-label="Books">
+          <div class="book-grid">
+            <article class="book-card" id="we-the-nameless">
+              <img class="book-cover" src="assets/genesis-cover.jpg" width="1024" height="1536" alt="" loading="lazy">
+              <div>
+                <h3>We The Nameless</h3>
+                <p>Our first book is Genesis. It starts at the beginning, as you might expect.</p>
+                <a class="line-link" href="https://www.amazon.com/dp/B0HNQ23QKT">Genesis on Amazon</a>
+                <a class="line-link secondary-book-link" href="https://wethenameless.com/">Visit the book site</a>
+              </div>
+            </article>
+            <article class="book-card" id="burn-math-class">
+              <!-- Cover from Basic Books: https://www.hachettebookgroup.com/titles/jason-wilkes/burn-math-class/9780465073818/ -->
+              <img class="book-cover" src="assets/burn-math-class.jpg" width="421" height="639" alt="" loading="lazy">
+              <div>
+                <h3>Burn Math Class</h3>
+                <p>Jason Wilkes invites you to rebuild mathematics yourself, starting with arithmetic.</p>
+                <a class="line-link" href="https://www.amazon.com/dp/0465053734">Burn Math Class on Amazon</a>
+              </div>
+            </article>
           </div>
         </section>
       </div>

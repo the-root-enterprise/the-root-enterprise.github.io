@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-appearance="workspace">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,7 +7,9 @@
   <meta name="theme-color" content="#17171c">
   <title>YHWH · The Root Enterprise</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" id="appearance-style" href="style.css?v=appearance">
+  <link rel="stylesheet" href="appearance.css">
+  <script src="appearance.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -17,6 +19,23 @@
         <span class="wordmark-icon"><span class="ld-mark" aria-hidden="true"></span></span>
         <span>The Root Enterprise</span>
       </a>
+      <nav class="corp-nav" aria-label="Main navigation">
+        <a href="index.html#organizations">Organizations</a>
+        <a href="index.html#our-story">Our story</a>
+        <a href="index.html#new-books">Books</a>
+        <a href="yhwh.html" aria-current="page">Meet YHWH</a>
+      </nav>
+      <div class="appearance" hidden>
+        <label for="appearance-level">Appearance</label>
+        <div class="appearance-control">
+          <input type="range" id="appearance-level" min="0" max="2" step="1" value="1" aria-valuetext="Workspace">
+          <div class="appearance-stops" aria-hidden="true">
+            <span data-level="corp">Corp</span>
+            <span data-level="workspace">Workspace</span>
+            <span data-level="dev">Dev</span>
+          </div>
+        </div>
+      </div>
       <a class="masthead-github" href="https://github.com/the-root-enterprise">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </header>
@@ -45,8 +64,8 @@
         </div>
         <figure class="member-portrait">
           <div class="asset-bar"><span class="ld-mark" aria-hidden="true"></span>profile-photo</div>
-          <blockquote>“Thou shalt not make an image of me”</blockquote>
-          <figcaption>Profile photo supplied by the member. <a href="https://www.sefaria.org/Exodus.20.4?lang=bi">Exodus 20:4</a></figcaption>
+          <blockquote class="profile-inscription" lang="hbo-Phnx" dir="rtl" cite="https://www.sefaria.org/Exodus.20.4?lang=bi">𐤋𐤀 𐤕𐤏𐤔𐤄 𐤋𐤊 𐤐𐤎𐤋 𐤅𐤊𐤋 𐤕𐤌𐤅𐤍𐤄</blockquote>
+          <figcaption>Lit. <em>No pictures.</em> Profile photo supplied by the member. <a href="https://www.sefaria.org/Exodus.20.4?lang=bi" aria-label="Source, Exodus 20:4">Source</a>.</figcaption>
         </figure>
       </section>
 
