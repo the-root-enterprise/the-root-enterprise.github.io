@@ -24,51 +24,6 @@
   text-decoration: none;
 }
 
-.yhwh-preview h2 {
-  max-inline-size: 24ch;
-  margin-block-end: clamp(1rem, 4vw, 2rem);
-  font-size: clamp(2rem, 5vw, 4.5rem);
-  line-height: 1.04;
-  text-wrap: balance;
-}
-
-.yhwh-preview .yhwh-shots {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(9rem, 20vw, 14rem);
-  align-items: end;
-  gap: clamp(1rem, 3vw, 1.75rem);
-}
-
-.yhwh-preview .yhwh-shot { margin: 0; }
-
-.yhwh-preview .yhwh-shot a {
-  display: block;
-  overflow: hidden;
-  border: 1px solid var(--chrome-rule);
-  border-radius: .4rem;
-  background: var(--chrome);
-}
-
-.yhwh-preview .yhwh-shot img {
-  display: block;
-  inline-size: 100%;
-  block-size: auto;
-}
-
-.yhwh-preview .yhwh-shot figcaption {
-  padding-block-start: .6rem;
-  color: var(--muted);
-  font-size: .875rem;
-}
-
-@media (max-width: 42rem) {
-  .yhwh-preview .yhwh-shots { grid-template-columns: minmax(0, 1fr); }
-  .yhwh-preview .yhwh-shot-mobile {
-    inline-size: min(82%, 17rem);
-    margin-inline: auto;
-  }
-}
-
 .asset-window > .hero-caption {
   display: flex;
   align-items: center;
